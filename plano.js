@@ -62,38 +62,38 @@ const PLANO_ITENS = [
     inicio: "2026-12-21", fim: "2027-01-03"
   },
   {
-    id: "f1-use-a-cabeca", fase: "f1", tipo: "livro",
+    id: "f1-use-a-cabeca", capa: "capas/use-a-cabeca-python.jpg", fase: "f1", tipo: "livro",
     titulo: "Use a Cabeça! Python (Paul Barry)",
     oque: "Livro principal da fase. Fazer todos os exercícios no computador. Entrega: um script Python que resolva algo real num sistema seu.",
     inicio: "2026-12-21", fim: "2027-02-14"
   },
   {
-    id: "f1-asimov-python", fase: "f1", tipo: "curso",
+    id: "f1-asimov-python", logo: "capas/logo-asimov.jpg", fase: "f1", tipo: "curso",
     titulo: "Asimov Academy: trilha de Python",
     oque: "Fazer junto com o Use a Cabeça, para praticar e tirar dúvidas.",
     inicio: "2027-01-04", fim: "2027-02-14"
   },
   {
-    id: "f1-pense", fase: "f1", tipo: "livro",
+    id: "f1-pense", capa: "capas/pense-em-python.jpg", fase: "f1", tipo: "livro",
     titulo: "Pense em Python (Allen Downey)",
     oque: "Não precisa ler inteiro: fazer os exercícios dos capítulos para fixar o que viu no Use a Cabeça.",
     inicio: "2027-02-15", fim: "2027-03-07"
   },
   {
-    id: "f1-algoritmos", fase: "f1", tipo: "livro",
+    id: "f1-algoritmos", capa: "capas/entendendo-algoritmos.jpg", fase: "f1", tipo: "livro",
     titulo: "Entendendo Algoritmos, 2ª ed. (Aditya Bhargava)",
     oque: "Estruturas de dados, busca, ordenação, grafos e Big O, de forma ilustrada e com código em Python. Cobre o item \"Estruturas de dados e algoritmos\" da preparação do MSAI.",
     inicio: "2027-03-08", fim: "2027-04-04",
     compra: { preco: 96.00, loja: "Martins Fontes", nota: "Novatec, 2026. ISBN 978-85-7522-929-3. Confira na Amazon pelo ISBN." }
   },
   {
-    id: "f1-sql", fase: "f1", tipo: "livro",
+    id: "f1-sql", capa: "capas/sql-analise-dados.jpg", fase: "f1", tipo: "livro",
     titulo: "SQL para Análise de Dados (Cathy Tanimura)",
     oque: "Praticar no Postgres/Supabase dos seus projetos. Entrega: consultas de análise úteis para um sistema seu.",
     inicio: "2027-04-05", fim: "2027-05-02"
   },
   {
-    id: "f1-asimov-dados", fase: "f1", tipo: "curso",
+    id: "f1-asimov-dados", logo: "capas/logo-asimov.jpg", fase: "f1", tipo: "curso",
     titulo: "Asimov Academy: cursos de análise de dados",
     oque: "Prática de dados com Python para acompanhar algoritmos e SQL.",
     inicio: "2027-03-08", fim: "2027-05-02"
@@ -101,7 +101,7 @@ const PLANO_ITENS = [
 
   // ---------- Fase 2 ----------
   {
-    id: "f2-ia-generativa", fase: "f2", tipo: "livro",
+    id: "f2-ia-generativa", capa: "capas/ia-generativa-dev.jpg", fase: "f2", tipo: "livro",
     titulo: "IA Generativa para Desenvolvimento de Software (Sergio Pereira)",
     oque: "Curto e prático. Aplicar direto no seu fluxo com Claude Code, Codex e Gemini CLI.",
     inicio: "2027-05-03", fim: "2027-05-23"
@@ -114,7 +114,7 @@ const PLANO_ITENS = [
     compra: { preco: 78.66, loja: "Amazon" }
   },
   {
-    id: "f2-engenharia-ia", fase: "f2", tipo: "livro",
+    id: "f2-engenharia-ia", capa: "capas/engenharia-ia.jpg", fase: "f2", tipo: "livro",
     titulo: "Engenharia de IA (Chip Huyen)",
     oque: "O livro mais importante da lista: ler com calma e anotar. Entrega: avaliar (evals) e melhorar um fluxo do orquestrador.",
     inicio: "2027-06-14", fim: "2027-08-08"
@@ -127,26 +127,26 @@ const PLANO_ITENS = [
     compra: { preco: 109.81, loja: "Amazon" }
   },
   {
-    id: "f2-agentes", fase: "f2", tipo: "livro",
+    id: "f2-agentes", capa: "capas/agentes-ia.jpg", fase: "f2", tipo: "livro",
     titulo: "Construindo Aplicações com Agentes de IA (Michael Albada)",
     oque: "Aplicar no orquestrador e na central de WhatsApp. Entrega: um agente novo funcionando.",
     inicio: "2027-09-13", fim: "2027-10-17"
   },
   {
-    id: "f2-guia-agentes", fase: "f2", tipo: "livro",
+    id: "f2-guia-agentes", capa: "capas/guia-ilustrado-agentes.jpg", fase: "f2", tipo: "livro",
     titulo: "An Illustrated Guide to AI Agents (Grootendorst e Alammar)",
     oque: "Só se a tradução em português já tiver saído; se não, siga para a Fase 3 e encaixe quando sair. Mostra o que acontece por dentro do agente: memória, planejamento, quantização.",
     inicio: "2027-10-18", fim: "2027-11-21",
     compra: { aguardar: true, nota: "Aguardar a tradução em português (ainda não anunciada)." }
   },
   {
-    id: "f2-asimov-ia", fase: "f2", tipo: "curso",
+    id: "f2-asimov-ia", logo: "capas/logo-asimov.jpg", fase: "f2", tipo: "curso",
     titulo: "Asimov Academy: trilha de IA",
     oque: "Prática de IA e agentes em paralelo com os livros da fase.",
     inicio: "2027-05-03", fim: "2027-11-21"
   },
   {
-    id: "f2-dio", fase: "f2", tipo: "curso",
+    id: "f2-dio", logo: "capas/logo-dio.jpg", fase: "f2", tipo: "curso",
     titulo: "DIO: 1 bootcamp de IA com certificado",
     oque: "Escolher um bootcamp de IA e publicar o projeto final no GitHub, para o portfólio.",
     inicio: "2027-05-03", fim: "2027-11-21"
@@ -444,6 +444,9 @@ function planoIniciais(titulo) {
 
 function planoCapa(item, grande) {
   const classe = `plano-capa${grande ? " plano-capa-grande" : ""}`;
+  if (item.logo) {
+    return `<img class="${classe} plano-logo" src="${esc(item.logo)}" alt="" loading="lazy" decoding="async">`;
+  }
   if (item.capa) {
     return `<img class="${classe}" src="${esc(item.capa)}" alt="Capa: ${esc(item.titulo)}" loading="lazy" decoding="async">`;
   }

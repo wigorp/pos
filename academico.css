@@ -1374,6 +1374,20 @@ img.plano-capa-grande {
   max-height: 88px;
 }
 
+/* Logo da plataforma (Asimov, DIO) nos cursos: quadrado */
+img.plano-logo {
+  height: 46px;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+img.plano-logo.plano-capa-grande {
+  width: 66px;
+  height: 66px;
+  border-radius: 14px;
+}
+
 .plano-capa-vazia,
 .plano-capa-icone {
   display: grid;
@@ -1783,6 +1797,11 @@ details.plano-fase[open] > summary::before {
   img.plano-capa-grande {
     height: auto;
     max-height: 75px;
+  }
+
+  img.plano-logo.plano-capa-grande {
+    width: 56px;
+    height: 56px;
   }
 
   .plano-salvar {
