@@ -351,6 +351,8 @@ function renderizar() {
   renderizarResumo();
   renderizarLista();
   renderizarProjetos();
+  // Plano de estudos (plano.js, carregado depois deste arquivo)
+  if (typeof renderizarPlano === "function") renderizarPlano();
 }
 
 
@@ -511,11 +513,17 @@ async function exigirToken() {
 
 /* ---------- gravação ---------- */
 
-async function gravar(token, cursos, operacoes, mensagem, aoProgredir, nova, listaProjetos) {
+// "extras" grava outras chaves do cofre junto (ex.: { plano } do plano de estudos)
+async function gravar(token, cursos, operacoes, mensagem, aoProgredir, nova, listaProjetos, extras) {
   const chave = nova ? nova.chave : estado.chave;
   const kdf = nova ? nova.kdf : estado.cofre.kdf;
 
-  const dados = { ...estado.dados, cursos, ...(listaProjetos ? { projetos: listaProjetos } : {}) };
+  const dados = {
+    ...estado.dados,
+    cursos,
+    ...(listaProjetos ? { projetos: listaProjetos } : {}),
+    ...(extras || {})
+  };
   const cofre = await Cofre.montarCofre(chave, kdf, dados);
 
   const manifesto = ordenar(cursos)
