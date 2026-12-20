@@ -8,6 +8,7 @@ Site estático publicado no GitHub Pages: https://wigorp.github.io/pos/
 | `login.html` / `login.js` | Login da área acadêmica e configuração do primeiro acesso |
 | `area-academica.html` / `painel.js` | Painel das pós-graduações: cursos, certificados, edição |
 | `plano.js` | Plano de estudos do painel: etapas, datas, prazos e lista de compras |
+| `capas/` | Capas dos livros do plano (miniaturas JPG) |
 | `cofre.js` | Criptografia e gravação no GitHub |
 | `academico.css` | Estilos do login e do painel |
 | `dados/` | Dados e certificados **criptografados** (gerado pelo painel) |
@@ -71,3 +72,7 @@ fica em `plano.js`; para mudar o plano, edite a lista `PLANO_ITENS`.
 - Marque **Concluído** nas etapas e **Comprado** na lista de compras e clique em **Salvar progresso**.
   O progresso vai para o cofre, criptografado, como o resto dos dados.
 - O texto do plano em si fica em `plano.js`, sem criptografia (como todo o código do site).
+- Capas: salve a imagem em `capas/` (JPG, até 240×320) e aponte o campo `capa` do livro para ela.
+  Livro sem capa mostra as iniciais do título.
+- O botão **Recolher/Expandir** do topo fecha o plano inteiro (fica lembrado no aparelho);
+  a seta de cada item mostra ou esconde os detalhes.

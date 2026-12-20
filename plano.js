@@ -107,7 +107,7 @@ const PLANO_ITENS = [
     inicio: "2027-05-03", fim: "2027-05-23"
   },
   {
-    id: "f2-vibe-coding", fase: "f2", tipo: "livro",
+    id: "f2-vibe-coding", capa: "capas/vibe-coding.jpg", fase: "f2", tipo: "livro",
     titulo: "Indo Além da Vibe Coding (Addy Osmani)",
     oque: "Continua o anterior: como usar código gerado por IA sem perder qualidade nem manutenção. Revisar o AGENTS.md/CLAUDE.md dos seus projetos com o que aprender.",
     inicio: "2027-05-24", fim: "2027-06-13",
@@ -120,7 +120,7 @@ const PLANO_ITENS = [
     inicio: "2027-06-14", fim: "2027-08-08"
   },
   {
-    id: "f2-rag", fase: "f2", tipo: "livro",
+    id: "f2-rag", capa: "capas/sistemas-rag.jpg", fase: "f2", tipo: "livro",
     titulo: "Sistemas RAG na Prática (Mendelevitch e Bao)",
     oque: "Aprofunda o RAG que o Engenharia de IA apresenta. Entrega: busca com RAG em cima dos dados do ERP no orquestrador.",
     inicio: "2027-08-09", fim: "2027-09-12",
@@ -154,21 +154,21 @@ const PLANO_ITENS = [
 
   // ---------- Fase 3 ----------
   {
-    id: "f3-estatistica", fase: "f3", tipo: "livro",
+    id: "f3-estatistica", capa: "capas/estatistica-pratica.jpg", fase: "f3", tipo: "livro",
     titulo: "Estatística Prática para Cientistas de Dados, 2ª ed. (Bruce, Bruce e Gedeck)",
     oque: "Os conceitos de estatística que o Machine Learning usa, com exemplos em Python. Cobre parte de \"Probabilidade e estatística\" da preparação do MSAI.",
     inicio: "2027-11-22", fim: "2028-01-09",
     compra: { preco: 62.69, loja: "Amazon" }
   },
   {
-    id: "f3-geron", fase: "f3", tipo: "livro",
+    id: "f3-geron", capa: "capas/maos-a-obra.jpg", fase: "f3", tipo: "livro",
     titulo: "Mãos à Obra: Aprendizado de Máquina com Scikit-Learn, Keras & TensorFlow, 2ª ed. (Aurélien Géron)",
     oque: "O livro prático de ML. A parte 1 (scikit-learn) continua ótima. A edição em português é a antiga, com TensorFlow; em 2025 saiu uma nova, com PyTorch, só em inglês. Na parte de redes neurais, pratique também em PyTorch.",
     inicio: "2028-01-10", fim: "2028-04-16",
     compra: { preco: 106.53, loja: "Amazon" }
   },
   {
-    id: "f3-ml-sistemas", fase: "f3", tipo: "livro",
+    id: "f3-ml-sistemas", capa: "capas/sistemas-ml.jpg", fase: "f3", tipo: "livro",
     titulo: "Projetando Sistemas de Machine Learning (Chip Huyen)",
     oque: "Liga o que você aprendeu de dados e ML ao ciclo de treino, deploy e monitoramento de modelos.",
     inicio: "2028-04-17", fim: "2028-06-11"
@@ -188,35 +188,35 @@ const PLANO_ITENS = [
 
   // ---------- Fase 4 ----------
   {
-    id: "f4-fund-engenharia", fase: "f4", tipo: "livro",
+    id: "f4-fund-engenharia", capa: "capas/fundamentos-engenharia.jpg", fase: "f4", tipo: "livro",
     titulo: "Fundamentos da Engenharia de Software (Schutta e Vega)",
     oque: "De programador a engenheiro: a base que prepara para os livros de arquitetura.",
     inicio: "2028-06-12", fim: "2028-07-16",
     compra: { preco: 100.32, loja: "Amazon" }
   },
   {
-    id: "f4-fund-arquitetura", fase: "f4", tipo: "livro",
+    id: "f4-fund-arquitetura", capa: "capas/fundamentos-arquitetura.jpg", fase: "f4", tipo: "livro",
     titulo: "Fundamentos da Arquitetura de Software, 2ª ed. (Richards e Ford)",
     oque: "Entrega: escrever ADRs (registros de decisão de arquitetura) para o Wygo e o Bonfrigo.",
     inicio: "2028-07-17", fim: "2028-09-03",
     compra: { preco: 122.74, loja: "Amazon", nota: "Atenção à edição: a 2ª é da Novatec." }
   },
   {
-    id: "f4-apis", fase: "f4", tipo: "livro",
+    id: "f4-apis", capa: "capas/estilos-apis.jpg", fase: "f4", tipo: "livro",
     titulo: "Dominando Estilos de APIs (Dynowski e Dulak)",
     oque: "REST, GraphQL, gRPC e eventos: quando usar cada um. Aplicar nas integrações do Bonfrigo e na API do Wygo.",
     inicio: "2028-09-04", fim: "2028-10-01",
     compra: { preco: 98.00, loja: "Amazon" }
   },
   {
-    id: "f4-dados", fase: "f4", tipo: "livro",
+    id: "f4-dados", capa: "capas/dados-intensivo.jpg", fase: "f4", tipo: "livro",
     titulo: "Projetando Aplicações com Uso Intensivo de Dados, 2ª ed. (Kleppmann e Riccomini)",
     oque: "O mais denso de todos: um capítulo por semana, com resumo. Revisar o multi-tenant do Wygo com o que aprender.",
     inicio: "2028-10-02", fim: "2029-01-07",
     compra: { preco: 126.35, loja: "Amazon" }
   },
   {
-    id: "f4-partes-dificeis", fase: "f4", tipo: "livro",
+    id: "f4-partes-dificeis", capa: "capas/arquitetura-partes-dificeis.jpg", fase: "f4", tipo: "livro",
     titulo: "Arquitetura de Software: As Partes Difíceis (Ford, Richards, Sadalage e Dehghani)",
     oque: "Trade-offs de arquitetura distribuída: quebrar sistemas, dividir dados, coordenar serviços. Fecha o bloco de arquitetura.",
     inicio: "2029-01-08", fim: "2029-03-04",
@@ -225,28 +225,28 @@ const PLANO_ITENS = [
 
   // ---------- Em paralelo ----------
   {
-    id: "par-produto", fase: "paralelo", tipo: "leve",
+    id: "par-produto", capa: "capas/mentalidade-produto.jpg", fase: "paralelo", tipo: "leve",
     titulo: "O Engenheiro de Software com Mentalidade de Produto (Drew Hoskins)",
     oque: "Pensar como dono do produto. Combina com quem cria sistema sem time de produto por trás.",
     inicio: "2026-12-28", fim: "2027-02-28",
     compra: { preco: 75.20, loja: "Amazon" }
   },
   {
-    id: "par-eficaz", fase: "paralelo", tipo: "leve",
+    id: "par-eficaz", capa: "capas/engenheiro-eficaz.jpg", fase: "paralelo", tipo: "leve",
     titulo: "O Engenheiro de Software Eficaz (Addy Osmani)",
     oque: "Priorizar trabalho de alto valor e aproveitar a IA no dia a dia.",
     inicio: "2027-03-01", fim: "2027-04-30",
     compra: { preco: 74.30, loja: "Amazon" }
   },
   {
-    id: "par-multiplicadora", fase: "paralelo", tipo: "leve",
+    id: "par-multiplicadora", capa: "capas/mentalidade-multiplicadora.jpg", fase: "paralelo", tipo: "leve",
     titulo: "O Engenheiro de Software com Mentalidade Multiplicadora (Gregor Ojstersek)",
     oque: "A passagem de engenheiro sênior para líder técnico.",
     inicio: "2027-05-01", fim: "2027-06-30",
     compra: { preco: 87.00, loja: "Livraria da Travessa", nota: "Confira também na Amazon." }
   },
   {
-    id: "par-lideranca", fase: "paralelo", tipo: "leve",
+    id: "par-lideranca", capa: "capas/lideranca.jpg", fase: "paralelo", tipo: "leve",
     titulo: "Liderança em Engenharia de Software: As Partes Difíceis (Buriticá e Turnbull)",
     oque: "Liderar equipes de engenharia. Fecha a sequência de carreira: produto, eficácia, liderança técnica, gestão.",
     inicio: "2027-07-01", fim: "2027-08-31",
@@ -279,19 +279,19 @@ const PLANO_ITENS = [
 
   // ---------- Opcionais (sem data) ----------
   {
-    id: "opc-programacao-ia", fase: "opcionais", tipo: "livro",
+    id: "opc-programacao-ia", capa: "capas/programacao-ia.jpg", fase: "opcionais", tipo: "livro",
     titulo: "Programação Utilizando IA (Tom Taulli)",
     oque: "Repete boa parte do IA Generativa para Desenvolvimento de Software e do Indo Além da Vibe Coding. Só se quiser um terceiro olhar sobre o tema.",
     compra: { preco: 61.50, loja: "Amazon" }
   },
   {
-    id: "opc-ml-referencia", fase: "opcionais", tipo: "livro",
+    id: "opc-ml-referencia", capa: "capas/ml-referencia.jpg", fase: "opcionais", tipo: "livro",
     titulo: "Machine Learning: Guia de Referência Rápida (Matt Harrison)",
     oque: "Livro de consulta, não de estudo: o Mãos à Obra cobre o mesmo conteúdo. Útil para ter na mesa depois da Fase 3.",
     compra: { preco: 58.78, loja: "Amazon" }
   },
   {
-    id: "opc-series-temporais", fase: "opcionais", tipo: "livro",
+    id: "opc-series-temporais", capa: "capas/series-temporais.jpg", fase: "opcionais", tipo: "livro",
     titulo: "Análise Prática de Séries Temporais (Aileen Nielsen)",
     oque: "Só se for prever demanda ou volume (ex.: logística do Bonfrigo). Se for ler, encaixe depois do Mãos à Obra.",
     compra: { preco: 79.58, loja: "Amazon" }
@@ -406,6 +406,64 @@ function planoSituacao(item, feitos, hoje) {
 }
 
 
+/* ---------- capas e recolher/expandir ---------- */
+
+const PLANO_ICONES = { curso: "🎓", ingles: "🗣️", marco: "🚩" };
+
+const PLANO_SETA =
+  `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+const PLANO_CHAVE_RECOLHIDO = "plano-estudos-recolhido";
+
+// Itens que o usuário abriu ou fechou (chave "regiao:id"). Sem escolha: os cartões
+// de "O que fazer agora" abrem expandidos e as linhas do plano, recolhidas.
+const planoAbertos = {};
+
+let planoRecolhido = (() => {
+  try { return localStorage.getItem(PLANO_CHAVE_RECOLHIDO) === "1"; } catch { return false; }
+})();
+
+function planoChaveAberto(regiao, id) {
+  return `${regiao}:${id}`;
+}
+
+function planoEstaAberto(regiao, id) {
+  const k = planoChaveAberto(regiao, id);
+  return k in planoAbertos ? planoAbertos[k] : regiao === "agora";
+}
+
+function planoIniciais(titulo) {
+  return titulo
+    .replace(/\(.*?\)/g, "")
+    .split(/[\s:,!.]+/)
+    .filter(p => p.length > 2 && !/^(com|para|uso|dos|das|the|and)$/i.test(p))
+    .slice(0, 3)
+    .map(p => p[0].toUpperCase())
+    .join("");
+}
+
+function planoCapa(item, grande) {
+  const classe = `plano-capa${grande ? " plano-capa-grande" : ""}`;
+  if (item.capa) {
+    return `<img class="${classe}" src="${esc(item.capa)}" alt="Capa: ${esc(item.titulo)}" loading="lazy" decoding="async">`;
+  }
+  if (item.tipo === "livro" || item.tipo === "leve") {
+    return `<span class="${classe} plano-capa-vazia" role="img" aria-label="Sem foto da capa"><small>${esc(planoIniciais(item.titulo))}</small></span>`;
+  }
+  return `<span class="${classe} plano-capa-icone" aria-hidden="true">${PLANO_ICONES[item.tipo] || "📌"}</span>`;
+}
+
+function planoBotaoToggle(regiao, item, aberto, texto) {
+  return `
+    <button type="button" class="plano-toggle${texto ? " plano-toggle-texto" : ""}"
+            data-plano-toggle="${esc(planoChaveAberto(regiao, item.id))}"
+            data-titulo="${esc(item.titulo)}"
+            aria-expanded="${aberto}" aria-label="${aberto ? "Recolher" : "Expandir"}: ${esc(item.titulo)}">
+      ${texto ? `<span>${esc(texto)}</span>` : ""}${PLANO_SETA}
+    </button>`;
+}
+
+
 /* ---------- renderização ---------- */
 
 function planoCheck(chave, feitos, rotulo, texto, extra) {
@@ -415,6 +473,12 @@ function planoCheck(chave, feitos, rotulo, texto, extra) {
              aria-label="${esc(rotulo)}">
       <span>${esc(texto)}</span>
     </label>`;
+}
+
+function planoCompraUrgente(item, feitos, hoje) {
+  const c = item.compra;
+  return Boolean(c && !c.aguardar && planoComData(item) &&
+    !feitos[PLANO_COMPRA + item.id] && hoje >= planoComprarAte(item));
 }
 
 // Linha de compra que aparece dentro da etapa
@@ -441,34 +505,55 @@ function planoBlocoDatas(item, comDuracao) {
 
 function planoCartao(item, feitos, hoje) {
   const s = planoSituacao(item, feitos, hoje);
+  const aberto = planoEstaAberto("agora", item.id);
   return `
-    <article class="course plano-card${s.chave === "feito" ? " prep-feito" : ""}">
-      <div class="course-top">
-        <span class="institution">${esc(PLANO_TIPOS[item.tipo])}</span>
-        <span class="tag ${s.classe}">${esc(s.rotulo)}</span>
+    <article class="course plano-card${s.chave === "feito" ? " prep-feito" : ""}${aberto ? " aberto" : ""}">
+      <div class="plano-card-topo">
+        ${planoCapa(item, true)}
+        <div class="plano-card-titulo">
+          <div class="course-top">
+            <span class="institution">${esc(PLANO_TIPOS[item.tipo])}</span>
+            <span class="tag ${s.classe}">${esc(s.rotulo)}</span>
+          </div>
+          <h3>${esc(item.titulo)}</h3>
+          <span class="plano-prazo-curto plano-so-recolhido">Prazo: <strong>${planoData(item.fim)}</strong></span>
+          ${planoCompraUrgente(item, feitos, hoje)
+            ? `<span class="plano-compra plano-compra-ja plano-so-recolhido">🛒 comprar já</span>` : ""}
+        </div>
       </div>
-      <h3>${esc(item.titulo)}</h3>
-      <p>${esc(item.oque)}</p>
-      <div class="plano-datas">${planoBlocoDatas(item, true)}</div>
-      ${planoInfoCompra(item, feitos, hoje)}
-      ${planoCheck(item.id, feitos, `Concluído: ${item.titulo}`, "Concluído")}
+      <div class="plano-detalhes">
+        <p>${esc(item.oque)}</p>
+        <div class="plano-datas">${planoBlocoDatas(item, true)}</div>
+        ${planoInfoCompra(item, feitos, hoje)}
+      </div>
+      <div class="plano-card-rodape">
+        ${planoCheck(item.id, feitos, `Concluído: ${item.titulo}`, "Concluído")}
+        ${planoBotaoToggle("agora", item, aberto, "Detalhes")}
+      </div>
     </article>`;
 }
 
 function planoLinha(item, feitos, hoje) {
   const s = planoSituacao(item, feitos, hoje);
+  const aberto = planoEstaAberto("fases", item.id);
   return `
-    <li class="plano-item plano-${s.chave}">
+    <li class="plano-item plano-${s.chave}${aberto ? " aberto" : ""}">
       ${planoCheck(item.id, feitos, `Concluído: ${item.titulo}`, "Concluído", "plano-item-check")}
+      ${planoCapa(item)}
       <div class="plano-item-main">
         <span class="plano-tipo">${esc(PLANO_TIPOS[item.tipo])}</span>
         <strong>${esc(item.titulo)}</strong>
-        <p>${esc(item.oque)}</p>
-        ${planoInfoCompra(item, feitos, hoje)}
+        ${planoCompraUrgente(item, feitos, hoje)
+          ? `<span class="plano-compra plano-compra-ja plano-so-recolhido">🛒 comprar já</span>` : ""}
       </div>
       <div class="plano-datas plano-item-datas">
         ${planoBlocoDatas(item, false)}
         <span class="tag ${s.classe}">${esc(s.rotulo)}</span>
+      </div>
+      ${planoBotaoToggle("fases", item, aberto)}
+      <div class="plano-detalhes plano-item-detalhes">
+        <p>${esc(item.oque)}</p>
+        ${planoInfoCompra(item, feitos, hoje)}
       </div>
     </li>`;
 }
@@ -488,6 +573,7 @@ function planoLinhaCompra(item, feitos, hoje) {
   return `
     <li class="plano-item plano-compra-item${comprado ? " plano-feito" : ""}">
       ${planoCheck(chave, feitos, `Comprado: ${item.titulo}`, "Comprado", "plano-item-check")}
+      ${planoCapa(item)}
       <div class="plano-item-main">
         <strong>${esc(item.titulo)}</strong>
         ${c.nota ? `<p>${esc(c.nota)}</p>` : ""}
@@ -567,10 +653,17 @@ function renderizarPlano() {
       </details>`;
   }).join("");
 
+  raiz.classList.toggle("plano-recolhido", planoRecolhido);
   raiz.innerHTML = `
     <div class="projects-head">
       <h2 id="plano-title" class="group-title">📚 Plano de estudos</h2>
-      <span class="plano-periodo">${planoData(inicioPlano)} a ${planoData(fimPlano)}</span>
+      <div class="plano-head-acoes">
+        <span class="plano-periodo">${planoData(inicioPlano)} a ${planoData(fimPlano)}</span>
+        <button type="button" class="btn btn-ghost btn-sm plano-toggle-plano" data-plano-acao="recolher-plano"
+                aria-expanded="${!planoRecolhido}" aria-controls="plano-corpo">
+          <span>${planoRecolhido ? "Expandir" : "Recolher"}</span>${PLANO_SETA}
+        </button>
+      </div>
     </div>
 
     <div class="plano-resumo">
@@ -588,34 +681,43 @@ function renderizarPlano() {
       <button type="button" class="btn btn-primary btn-sm" data-plano-acao="salvar">Salvar progresso</button>
     </div>
 
-    ${destaque.length ? `
-      <h3 class="plano-subtitulo">${tituloDestaque}</h3>
-      <div class="grid plano-agora" data-plano-regiao="agora">
-        ${destaque.map(i => planoCartao(i, feitos, hoje)).join("")}
-      </div>` : ""}
+    <div id="plano-corpo" class="plano-corpo" ${planoRecolhido ? "hidden" : ""}>
+      ${destaque.length ? `
+        <h3 class="plano-subtitulo">${tituloDestaque}</h3>
+        <div class="grid plano-agora" data-plano-regiao="agora">
+          ${destaque.map(i => planoCartao(i, feitos, hoje)).join("")}
+        </div>` : ""}
 
-    <h3 class="plano-subtitulo">Plano completo</h3>
-    <div class="plano-fases" data-plano-regiao="fases">${blocoFases}</div>
+      <div class="plano-subtitulo-linha">
+        <h3 class="plano-subtitulo">Plano completo</h3>
+        <span class="plano-tudo">
+          <button type="button" class="link-button" data-plano-acao="expandir-tudo">Expandir tudo</button>
+          ·
+          <button type="button" class="link-button" data-plano-acao="recolher-tudo">Recolher tudo</button>
+        </span>
+      </div>
+      <div class="plano-fases" data-plano-regiao="fases">${blocoFases}</div>
 
-    <details class="plano-fase plano-compras" data-fase="compras" ${comprarJa ? "open" : ""}>
-      <summary>
-        <span class="plano-fase-titulo">🛒 Lista de compras</span>
-        <span class="plano-fase-info">${faltam.length
-          ? `faltam ${plural(faltam.length, "livro")} · ${planoReais(valorFalta)}${comprarJa ? ` · ${comprarJa} para comprar já` : ""}`
-          : "tudo comprado ✓"}</span>
-      </summary>
-      <p class="plano-fase-resumo">Na ordem em que cada livro vai ser usado. Preços vistos em ${PLANO_PRECOS_EM}; podem mudar.</p>
-      <ul class="plano-lista" data-plano-regiao="compras">
-        ${comprasPlano.map(i => planoLinhaCompra(i, feitos, hoje)).join("")}
-        ${comprasOutras.length ? `<li class="plano-lista-sep">Aguardando ou opcionais (fora do total)</li>` : ""}
-        ${comprasOutras.map(i => planoLinhaCompra(i, feitos, hoje)).join("")}
-      </ul>
-    </details>
+      <details class="plano-fase plano-compras" data-fase="compras" ${comprarJa ? "open" : ""}>
+        <summary>
+          <span class="plano-fase-titulo">🛒 Lista de compras</span>
+          <span class="plano-fase-info">${faltam.length
+            ? `faltam ${plural(faltam.length, "livro")} · ${planoReais(valorFalta)}${comprarJa ? ` · ${comprarJa} para comprar já` : ""}`
+            : "tudo comprado ✓"}</span>
+        </summary>
+        <p class="plano-fase-resumo">Na ordem em que cada livro vai ser usado. Preços vistos em ${PLANO_PRECOS_EM}; podem mudar.</p>
+        <ul class="plano-lista" data-plano-regiao="compras">
+          ${comprasPlano.map(i => planoLinhaCompra(i, feitos, hoje)).join("")}
+          ${comprasOutras.length ? `<li class="plano-lista-sep">Aguardando ou opcionais (fora do total)</li>` : ""}
+          ${comprasOutras.map(i => planoLinhaCompra(i, feitos, hoje)).join("")}
+        </ul>
+      </details>
 
-    <details class="plano-fase plano-rotina">
-      <summary><span class="plano-fase-titulo">Rotina e regras</span></summary>
-      <ul>${PLANO_ROTINA.map(r => `<li>${r}</li>`).join("")}</ul>
-    </details>`;
+      <details class="plano-fase plano-rotina">
+        <summary><span class="plano-fase-titulo">Rotina e regras</span></summary>
+        <ul>${PLANO_ROTINA.map(r => `<li>${r}</li>`).join("")}</ul>
+      </details>
+    </div>`;
 }
 
 
@@ -632,16 +734,30 @@ function planoRestaurarFases(abertas) {
   });
 }
 
-function planoRedesenhar(foco) {
+function planoRedesenhar(focoSeletor) {
   const abertas = planoFasesAbertas();
   renderizarPlano();
   planoRestaurarFases(abertas);
-  if (foco) {
-    const sel = `input[data-plano-id="${CSS.escape(foco.id)}"]`;
-    const alvo = document.querySelector(`#plano [data-plano-regiao="${foco.regiao}"] ${sel}`) ||
-      document.querySelector(`#plano ${sel}`);
+  if (focoSeletor) {
+    const alvo = document.querySelector(focoSeletor);
     if (alvo) alvo.focus();
   }
+}
+
+function planoDefinirAberto(container, botao, aberto) {
+  container.classList.toggle("aberto", aberto);
+  botao.setAttribute("aria-expanded", String(aberto));
+  botao.setAttribute("aria-label", `${aberto ? "Recolher" : "Expandir"}: ${botao.dataset.titulo}`);
+  planoAbertos[botao.dataset.planoToggle] = aberto;
+}
+
+function planoTodasAsLinhas(aberto) {
+  document.querySelectorAll('#plano [data-plano-regiao="fases"] .plano-item').forEach(li => {
+    const botao = li.querySelector("[data-plano-toggle]");
+    if (botao) planoDefinirAberto(li, botao, aberto);
+  });
+  document.querySelectorAll('#plano [data-plano-regiao="fases"] details.plano-fase')
+    .forEach(d => (d.open = aberto));
 }
 
 document.getElementById("plano").addEventListener("change", e => {
@@ -657,18 +773,43 @@ document.getElementById("plano").addEventListener("change", e => {
   if (!planoMudancas()) planoRascunho = null;
 
   const regiao = cb.closest("[data-plano-regiao]");
-  planoRedesenhar({ id, regiao: regiao ? regiao.dataset.planoRegiao : "" });
+  const sel = `input[data-plano-id="${CSS.escape(id)}"]`;
+  planoRedesenhar(regiao
+    ? `#plano [data-plano-regiao="${regiao.dataset.planoRegiao}"] ${sel}`
+    : `#plano ${sel}`);
 });
 
 document.getElementById("plano").addEventListener("click", async e => {
+  const toggle = e.target.closest("[data-plano-toggle]");
+  if (toggle) {
+    const container = toggle.closest(".plano-item, .plano-card");
+    if (container) planoDefinirAberto(container, toggle, !container.classList.contains("aberto"));
+    return;
+  }
+
   const btn = e.target.closest("[data-plano-acao]");
   if (!btn) return;
+  const acao = btn.dataset.planoAcao;
 
-  if (btn.dataset.planoAcao === "descartar") {
+  if (acao === "recolher-plano") {
+    planoRecolhido = !planoRecolhido;
+    try { localStorage.setItem(PLANO_CHAVE_RECOLHIDO, planoRecolhido ? "1" : "0"); } catch { /* ignora */ }
+    planoRedesenhar('#plano [data-plano-acao="recolher-plano"]');
+    return;
+  }
+
+  if (acao === "expandir-tudo" || acao === "recolher-tudo") {
+    planoTodasAsLinhas(acao === "expandir-tudo");
+    return;
+  }
+
+  if (acao === "descartar") {
     planoRascunho = null;
     planoRedesenhar();
     return;
   }
+
+  if (acao !== "salvar") return;
 
   const token = await exigirToken();
   if (!token) return;

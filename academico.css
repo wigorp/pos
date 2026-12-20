@@ -1276,6 +1276,7 @@ input[type=file]::file-selector-button {
 }
 
 
+
 /* =========================================================
    PLANO DE ESTUDOS
 ========================================================= */
@@ -1289,10 +1290,26 @@ input[type=file]::file-selector-button {
   box-shadow: var(--shadow);
 }
 
+.plano-head-acoes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .plano-periodo {
   color: var(--text-secondary);
   font-size: .84rem;
   font-weight: 700;
+}
+
+.plano-toggle-plano svg,
+.plano-toggle svg {
+  transition: transform .2s;
+}
+
+.plano-toggle-plano[aria-expanded="true"] svg,
+.plano-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
 }
 
 .plano-resumo {
@@ -1311,14 +1328,172 @@ input[type=file]::file-selector-button {
   letter-spacing: -.2px;
 }
 
+.plano-subtitulo-linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+
+.plano-tudo {
+  color: var(--text-secondary);
+  font-size: .85rem;
+}
+
 .plano .grid {
   margin-bottom: 0;
 }
+
+/* ---------- capas ---------- */
+
+.plano-capa {
+  display: block;
+  flex-shrink: 0;
+  width: 46px;
+  height: 62px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.plano-capa-grande {
+  width: 66px;
+  height: 88px;
+}
+
+/* A foto segue o formato da capa (algumas são quadradas); só o espaço reservado tem altura fixa */
+img.plano-capa {
+  height: auto;
+  max-height: 62px;
+}
+
+img.plano-capa-grande {
+  height: auto;
+  max-height: 88px;
+}
+
+.plano-capa-vazia,
+.plano-capa-icone {
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  color: var(--text-secondary);
+}
+
+.plano-capa-vazia {
+  background: linear-gradient(160deg, var(--primary-light), var(--surface-2));
+}
+
+.plano-capa-vazia small {
+  font-size: .7rem;
+  font-weight: 850;
+  letter-spacing: .6px;
+  color: var(--primary);
+}
+
+.plano-capa-icone {
+  font-size: 1.3rem;
+}
+
+/* ---------- botão de recolher/expandir ---------- */
+
+.plano-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  background: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.plano-toggle:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.plano-toggle-texto {
+  width: auto;
+  padding: 0 10px;
+  font-size: .8rem;
+  font-weight: 750;
+}
+
+.plano-detalhes {
+  display: none;
+}
+
+.aberto > .plano-detalhes {
+  display: grid;
+  gap: 10px;
+}
+
+.aberto .plano-so-recolhido {
+  display: none;
+}
+
+/* ---------- cartões de "agora" ---------- */
 
 .plano-card {
   background: var(--surface-2);
   box-shadow: none;
 }
+
+.plano-card-topo {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.plano-card-titulo {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+
+.plano-card-titulo .course-top {
+  width: 100%;
+}
+
+.plano-card .plano-detalhes p {
+  color: var(--text-secondary);
+  font-size: .9rem;
+}
+
+.plano-prazo-curto {
+  color: var(--text-secondary);
+  font-size: .84rem;
+}
+
+.plano-card-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.plano-check {
+  margin: 0;
+  align-items: center;
+  font-weight: 700;
+}
+
+.plano-check input {
+  margin-top: 0;
+}
+
+/* ---------- datas, situação e compra ---------- */
 
 .plano-datas {
   display: flex;
@@ -1337,14 +1512,38 @@ input[type=file]::file-selector-button {
   text-transform: uppercase;
 }
 
-.plano-check {
-  margin: auto 0 0;
-  font-weight: 700;
-}
-
 .tag-atrasado {
   background: var(--danger-light);
   color: var(--danger);
+}
+
+.plano-compra {
+  display: inline-block;
+  justify-self: start;
+  padding: 4px 10px;
+  background: var(--surface-3);
+  border-radius: 8px;
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.plano-item-main .plano-compra {
+  margin-top: 6px;
+}
+
+.plano-compra-ja {
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+.plano-comprado {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.plano-urgente {
+  color: var(--warning);
 }
 
 .plano-salvar {
@@ -1368,6 +1567,8 @@ input[type=file]::file-selector-button {
   color: var(--primary);
   font-weight: 750;
 }
+
+/* ---------- fases e linhas ---------- */
 
 .plano-fases {
   display: grid;
@@ -1430,10 +1631,10 @@ details.plano-fase[open] > summary::before {
 
 .plano-item {
   display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: start;
-  gap: 8px 16px;
-  padding: 14px 16px;
+  grid-template-columns: auto auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 12px 16px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -1441,8 +1642,15 @@ details.plano-fase[open] > summary::before {
   border-bottom: none;
 }
 
-.plano-item-check {
-  margin: 2px 0 0;
+.plano-item > .plano-item-check { grid-column: 1; grid-row: 1; }
+.plano-item > .plano-capa      { grid-column: 2; grid-row: 1; }
+.plano-item > .plano-item-main { grid-column: 3; grid-row: 1; }
+.plano-item > .plano-item-datas { grid-column: 4; grid-row: 1; }
+.plano-item > .plano-toggle    { grid-column: 5; grid-row: 1; }
+.plano-item > .plano-item-detalhes { grid-column: 3 / -1; grid-row: 2; }
+
+.plano-compra-item {
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
 }
 
 .plano-item-check span {
@@ -1460,10 +1668,14 @@ details.plano-fase[open] > summary::before {
   line-height: 1.35;
 }
 
-.plano-item-main p {
-  margin-top: 4px;
+.plano-item-main p,
+.plano-item-detalhes p {
   color: var(--text-secondary);
   font-size: .86rem;
+}
+
+.plano-item-main p {
+  margin-top: 4px;
 }
 
 .plano-tipo {
@@ -1498,10 +1710,26 @@ details.plano-fase[open] > summary::before {
   text-decoration: line-through;
 }
 
+.plano-feito > .plano-capa {
+  opacity: .55;
+}
+
 .plano-atrasado {
   background: color-mix(in srgb, var(--danger-light) 45%, transparent);
 }
 
+.plano-lista-sep {
+  padding: 10px 16px 6px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-secondary);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+
+.plano-compras,
 .plano-rotina {
   margin-top: 10px;
 }
@@ -1518,63 +1746,46 @@ details.plano-fase[open] > summary::before {
     padding: 18px 14px;
   }
 
-  .plano-item {
-    grid-template-columns: auto 1fr;
+  .plano-periodo {
+    display: none;
   }
 
-  .plano-item-datas {
-    grid-column: 2;
-    justify-content: start;
+  .plano-item {
+    grid-template-columns: auto auto minmax(0, 1fr) auto;
+    padding: 12px;
+    gap: 8px 10px;
+  }
+
+  .plano-item > .plano-item-datas {
+    grid-column: 2 / -1;
+    grid-row: 2;
     justify-items: start;
+    gap: 4px 14px;
+    font-size: .8rem;
     text-align: left;
+  }
+
+  .plano-item > .plano-toggle {
+    grid-column: 4;
+    grid-row: 1;
+  }
+
+  .plano-item > .plano-item-detalhes {
+    grid-column: 2 / -1;
+    grid-row: 3;
+  }
+
+  .plano-capa-grande {
+    width: 56px;
+    height: 75px;
+  }
+
+  img.plano-capa-grande {
+    height: auto;
+    max-height: 75px;
   }
 
   .plano-salvar {
     top: 76px;
   }
-}
-
-.plano-compra {
-  display: inline-block;
-  margin-top: 6px;
-  padding: 4px 10px;
-  background: var(--surface-3);
-  border-radius: 8px;
-  font-size: .8rem;
-  font-weight: 700;
-  color: var(--text-secondary);
-}
-
-.plano-compra-ja {
-  background: var(--warning-light);
-  color: var(--warning);
-}
-
-.plano-comprado {
-  background: var(--success-light);
-  color: var(--success);
-}
-
-.plano-card .plano-compra {
-  align-self: flex-start;
-  margin-top: 0;
-}
-
-.plano-compras {
-  margin-top: 10px;
-}
-
-.plano-lista-sep {
-  padding: 10px 16px 6px;
-  border-bottom: 1px solid var(--border);
-  background: var(--surface-2);
-  color: var(--text-secondary);
-  font-size: .76rem;
-  font-weight: 800;
-  letter-spacing: .6px;
-  text-transform: uppercase;
-}
-
-.plano-urgente {
-  color: var(--warning);
 }
